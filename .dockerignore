@@ -1,0 +1,11 @@
+.git
+.github
+target
+data
+.idea
+*.iml
+.classpath
+.project
+.settings
+dependency-reduced-pom.xml
+README.md

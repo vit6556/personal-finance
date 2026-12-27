@@ -17,6 +17,22 @@ mvn -q exec:java
 
 Команды вводятся после приглашения `>`. Выход из программы - `exit`. Закрытие терминала без `exit` или `logout` оставляет текущую сессию несохранённой.
 
+## Docker
+
+Образ публикуется в GitHub Container Registry с тегами `1.0` и `latest`.
+
+```bash
+docker pull ghcr.io/vit6556/personal-finance:1.0
+docker run --rm -it -v "$PWD/data:/app/data" ghcr.io/vit6556/personal-finance:1.0
+```
+
+Локальная сборка:
+
+```bash
+docker build -t personal-finance:1.0 .
+docker run --rm -it -v "$PWD/data:/app/data" personal-finance:1.0
+```
+
 ## Команды
 
 До входа доступны `help`, `register`, `login` и `exit`.
